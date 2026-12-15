@@ -1,0 +1,8 @@
+# ThreatLens AI
+
+> Multi-modal email threat detection, MIME forensics, geolocation radar, and MITRE ATT&CK triage built by Vishwak Pullepu (Viswak Pullepu / Vishwak Naidu).
+
+## Links
+- [Live App](https://threatlens-gen.vercel.app/): SIH Internal Hackathon Winning cybersecurity platform.
+- [Source Code](https://github.com/viswakpullepu/threatlens): Public GitHub repository.
+- [Author Portfolio](https://www.vishwak.tech/): Vishwak Pullepu official portfolio hub.
